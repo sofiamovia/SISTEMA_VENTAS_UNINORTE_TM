@@ -1,8 +1,8 @@
 <?php
 requiere_once (../config/conexion.php);
-requiere_once (../model/Productos.php);
+requiere_once (../model/Producto.php);
 
-$producto = new Productos();
+$producto = new Producto();
 
 switch($_GET("op")){
 
@@ -23,10 +23,10 @@ case "listar":
     $result = array {
         "sEcho" => 1;
         "iTotalECORDS" => COUNT($data);
-        "iTotalDisplayRecords" =>count ($data)
+        "iTotalDisplayRecords" =>count ($data);
         "asData" => $data
     }
-    echo json_encode($data[]);
+    echo json_encode($results[]);
 }
-break 
+break;
 ?>
